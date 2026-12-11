@@ -1,0 +1,102 @@
+.taulell {
+    width:800px;
+    height: 800px;
+    background: ivory;
+    margin: auto;
+    border: solid 10px maroon;
+}
+.filera {
+    height: 100px;
+    background-color: rgb(255, 0, 0);
+    font-size: 0;
+
+}
+.casella {
+    width: 80px;
+    height: 80px;
+    background-color: black;
+    display: inline-block;
+    padding: 10px;
+
+}
+
+
+.filera:nth-child(odd) .casella:nth-child(odd) {
+    background-color: white;
+    background-image: linear-gradient(45deg, white 30%, grey 100%);
+}
+.filera:nth-child(odd) .casella:nth-child(even) {
+    background-color: black;
+    background-image: linear-gradient(45deg, #444, #000);
+}
+.filera:nth-child(even) .casella:nth-child(odd) {
+    background-color: black;
+    background-image: linear-gradient(45deg, #444, #000);
+}
+.filera:nth-child(even) .casella:nth-child(even) {
+    background-color: white;
+    background-image: linear-gradient(45deg, white 30%, grey 100%);
+}
+
+.fitxa {
+    width: 80px;
+    height: 80px;
+    background-color: aquamarine;
+    background-image: radial-gradient(rgb(131, 227, 218), rgb(63, 133, 152)) ;
+    border-radius: 100%;
+    box-shadow: inset -5px -5px 5px black;
+
+    
+}
+
+/*
+.filera:nth-child(1) .fitxa {
+    background-color: lightgoldenrodyellow;
+}
+.filera:nth-child(2) .fitxa {
+    background-color: lightgoldenrodyellow;
+}
+.filera:nth-child(7) .fitxa {
+    background-color: lightcoral;
+}
+.filera:nth-child(8) .fitxa {
+    background-color: lightcoral;
+}
+*/
+
+.filera:nth-child(n+3) .fitxa {
+    background-color: aquamarine;
+      background-image: radial-gradient(rgb(147, 226, 228), rgb(53, 145, 174)) ;
+   
+    
+
+}
+.filera:nth-child(n+7) .fitxa{
+    background-color: pink;
+      background-image: radial-gradient(rgb(238, 154, 176), rgb(189, 69, 111)) ;
+}
+
+
+.filera:nth-child(n) .fitxa:hover {
+    background-color: red;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .fitxa:hover {
+    background-color: red;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(7) .fitxa:hover {
+    background-color: red;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .fitxa:hover {
+    background-color: red;
+    position: relative;
+    top: -200px;
+}

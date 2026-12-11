@@ -1,0 +1,67 @@
+body{
+    background-color: pink;
+}
+
+.floreta{
+    width: 240px;
+    height: 240px;
+    background:;
+    position: relative;
+    margin: 100px auto;
+
+}
+
+.fulla{
+    width: 100px;
+    height: 100px;
+    background: green;
+    border-radius: 0 100px 0 100px;
+    background-image: linear-gradient( 45deg, darkgreen 0%, darkgreen 30%, yellowgreen 50%, darkgreen 70%,  darkgreen 100%);
+    transform-origin: 0% 0%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+
+.f02{
+    transform: rotate(60deg);
+
+}
+
+.f03{
+    transform: rotate(120deg);
+
+}
+
+.f04{
+    transform: rotate(180deg);
+
+}
+
+.f05{
+    transform: rotate(240deg);
+
+}
+
+.f06{
+    transform: rotate(300deg);
+
+}
+
+.f01{
+    transform: rotate(360deg);
+
+}
+
+.floreta:hover{
+    animation: rotacio 1s infinite;
+}
+
+@keyframes rotacio{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
